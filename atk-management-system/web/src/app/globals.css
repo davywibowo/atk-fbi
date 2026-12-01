@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Antarmuka dirancang terang. Kunci ke mode terang agar teks tetap terbaca
+   walau perangkat pengguna memakai mode gelap. */
+:root {
+  color-scheme: light;
+}
+
+@theme inline {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}

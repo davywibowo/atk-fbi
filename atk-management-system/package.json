@@ -1,0 +1,15 @@
+{
+  "name": "atk-management-system",
+  "private": true,
+  "description": "Pintasan perintah. Kode aplikasi ada di folder web/.",
+  "scripts": {
+    "setup": "npm --prefix web install",
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix web run start",
+    "lint": "npm --prefix web run lint",
+    "typecheck": "npm --prefix web run typecheck",
+    "db:bundle": "bash supabase/scripts/bundle-migrations.sh"
+  },
+  "engines": { "node": ">=18.18.0" }
+}
